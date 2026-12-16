@@ -573,7 +573,7 @@ ul.prose { margin: 0; }
 
   .home-card-wrap { padding: 2rem 1rem; }
   .home-card { grid-template-columns: 1fr; padding: 2rem 1.5rem; }
-  .home-intro { grid-column: auto; }
+  .home-intro { grid-column: auto; letter-spacing: 0.04em; font-size: 0.9rem; }
 
   .banner { height: 12rem; }
   .title-block { padding-top: 2.2rem; }
