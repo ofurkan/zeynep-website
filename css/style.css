@@ -14,11 +14,8 @@
   --body: "Arimo", Arial, Helvetica, sans-serif;
 }
 
-/* Scale everything up a little on very large screens (4K etc.) */
+/* Same size at every screen width, like the Canva site (no scaling up on 4K) */
 html { font-size: 16px; }
-@media (min-width: 1800px) { html { font-size: 18.5px; } }
-@media (min-width: 2400px) { html { font-size: 22px; } }
-@media (min-width: 3200px) { html { font-size: 28px; } }
 
 *, *::before, *::after { box-sizing: border-box; }
 
