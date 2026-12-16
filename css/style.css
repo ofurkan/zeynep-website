@@ -418,7 +418,7 @@ ul.prose { margin: 0; }
 .page-performance { background: var(--cream); }
 .perf-hero {
   position: relative;
-  width: min(100% - 2.6rem, 120rem);
+  width: min(100% - 2.6rem, 82.8rem);   /* 1325px, as in the design */
   margin: 0 auto;
   aspect-ratio: 1325 / 999;
   overflow: hidden;
@@ -454,14 +454,18 @@ ul.prose { margin: 0; }
 .perf-photo {
   margin: 3.5rem 0 0;
 }
+/* Whole photo, never cropped: as wide as the content allows,
+   and never taller than the screen below the header */
 .perf-photo img {
-  width: 100%;
-  aspect-ratio: 1363 / 745;
-  object-fit: cover;
-  object-position: 50% 55%;
+  width: auto;
+  height: auto;
+  max-width: min(100% - 3rem, 85.2rem);
+  max-height: calc(100vh - var(--header-h) - 3rem);
+  margin: 0 auto;
 }
 .perf-photo figcaption {
-  width: min(var(--container), 100% - 3rem);
+  width: fit-content;
+  max-width: min(var(--container), 100% - 3rem);
   margin: 0.9rem auto 0;
   color: #000;
   font-family: var(--body);
