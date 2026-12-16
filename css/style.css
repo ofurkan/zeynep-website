@@ -574,7 +574,8 @@ ul.prose { margin: 0; }
 
   .banner { height: 12rem; }
   .title-block { padding-top: 2.2rem; }
-  .about-text .portrait { float: none; width: 100%; max-width: 22rem; height: auto; aspect-ratio: 315 / 355; margin: 0 0 2rem; }
+  /* Phones: show the whole photo at its own proportions */
+  .about-text .portrait { float: none; width: 100%; height: auto; aspect-ratio: auto; object-fit: initial; margin: 0 0 2rem; }
   .rule { margin-bottom: 2rem; }
 
   .video-grid { grid-template-columns: 1fr; row-gap: 1.5rem; }
