@@ -330,20 +330,17 @@ ul.prose { margin: 0; }
 .page-about .title-block .rule { width: min(34rem, 100%); }
 .page-videos .title-block .rule { width: min(37.5rem, 100%); }
 
-.about-intro {
-  display: grid;
-  grid-template-columns: minmax(0, 27rem) 19.7rem;
-  column-gap: 10rem;
-  align-items: start;
-}
-.about-intro .prose { margin-top: 2.95rem; }
-.about-intro img {
+/* Text wraps around the portrait, which sits flush right with its top
+   level with the first line */
+.about-text::after { content: ""; display: block; clear: both; }
+.about-text .portrait {
+  float: right;
   width: 19.7rem;
   height: 22.2rem;                /* 315 x 355 */
   object-fit: cover;
   object-position: 52% 50%;
+  margin: 0.55rem 0 1.5rem 3.75rem;
 }
-.about-more { margin-top: 2.9rem; }
 
 .cv-link {
   display: block;
@@ -564,7 +561,6 @@ ul.prose { margin: 0; }
 
 @media (max-width: 1100px) {
   .home-card { padding: 2.5rem 3rem 3rem; }
-  .about-intro { column-gap: 3rem; }
   .research-layout, .pub-layout { column-gap: 2rem; }
   .contact-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 27.8rem); }
 }
@@ -578,9 +574,7 @@ ul.prose { margin: 0; }
 
   .banner { height: 12rem; }
   .title-block { padding-top: 2.2rem; }
-  .about-intro { grid-template-columns: 1fr; row-gap: 2rem; }
-  .about-intro .prose { margin-top: 0; }
-  .about-intro img { width: 100%; max-width: 22rem; height: auto; aspect-ratio: 315 / 355; }
+  .about-text .portrait { float: none; width: 100%; max-width: 22rem; height: auto; aspect-ratio: 315 / 355; margin: 0 0 2rem; }
   .rule { margin-bottom: 2rem; }
 
   .video-grid { grid-template-columns: 1fr; row-gap: 1.5rem; }
