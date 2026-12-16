@@ -598,8 +598,7 @@ ul.prose { margin: 0; }
   .credit-band { margin-top: 3rem; }
 
   .perf-hero { width: 100%; aspect-ratio: auto; overflow: visible; }
-  .perf-hero > img { position: relative; height: auto; aspect-ratio: 1325 / 999; }
-  .hero-media .color-strip { position: absolute; top: 0; height: auto; }
+  .hero-media { position: relative; aspect-ratio: 1325 / 999; }
   .perf-hero .hero-text {
     position: static;
     width: auto;
