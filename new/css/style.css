@@ -394,7 +394,14 @@ section.block { padding: 7.5rem 0; }
   margin-bottom: 6rem;
 }
 .perf-intro figure { margin: 0; }
-.perf-intro img { width: 100%; aspect-ratio: 4 / 3.4; object-fit: cover; object-position: 50% 35%; }
+.spotlight { position: relative; overflow: hidden; background: var(--ink); }
+.spotlight img { display: block; width: 100%; height: auto; }
+.spot-base { filter: grayscale(1) brightness(0.72) blur(1.2px); transform: scale(1.01); }
+.spot-light {
+  position: absolute; inset: 0; height: 100%;
+  -webkit-mask-image: radial-gradient(ellipse 13% 21% at 60.5% 52%, #000 40%, transparent 100%);
+          mask-image: radial-gradient(ellipse 13% 21% at 60.5% 52%, #000 40%, transparent 100%);
+}
 figcaption, .caption {
   font-family: var(--ui);
   font-size: 0.78rem;
