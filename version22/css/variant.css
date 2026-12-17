@@ -1,0 +1,25 @@
+/* Version 22 · Iwan: /new/ with the four-centred pointed arch of Timurid architecture as the frame for photos and cards, and an edvār circle in the arch head */
+.edvar .ring{fill:none;stroke:currentColor;stroke-width:.35}
+.edvar .ring.in{stroke-dasharray:.6 1.2}
+.edvar .chords line{stroke:currentColor;stroke-width:.2;opacity:.6}
+.edvar .mode{fill:none;stroke:#e9b9a3;stroke-width:.4}
+.edvar .pt{fill:currentColor}
+.iwan{position:absolute;right:6vw;top:calc(var(--header-h) + 3vh);bottom:0;width:min(34vw,30rem);z-index:-1;color:rgba(245,238,226,.55);pointer-events:none}
+.iwan-line{position:absolute;inset:0;width:100%;height:100%;fill:rgba(245,238,226,.04);stroke:currentColor;stroke-width:1.2}
+.tymp{position:absolute;left:12%;width:76%;top:10%}
+.hero-inner{position:relative}
+.portrait-frame::before{display:none}
+.portrait-frame img{-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 125%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0 125V46.5C0 19.1 30 8.5 50 0C70 8.5 100 19.1 100 46.5V125Z%22/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 125%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0 125V46.5C0 19.1 30 8.5 50 0C70 8.5 100 19.1 100 46.5V125Z%22/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+.frame-line{position:absolute;inset:1.25rem -1.25rem -1.25rem 1.25rem;width:100%;height:100%;fill:none;stroke:var(--rubric);stroke-width:1;z-index:-1;overflow:visible}
+.arch-mask{-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 110%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0 110V41.4C0 16.8 30 7.5 50 0C70 7.5 100 16.8 100 41.4V110Z%22/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 110%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0 110V41.4C0 16.8 30 7.5 50 0C70 7.5 100 16.8 100 41.4V110Z%22/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;background:none}
+.arch-mask img{aspect-ratio:1/1.1;object-fit:cover;object-position:60% 50%}
+.perf-intro figcaption{text-align:center}
+.eyebrow .num{display:inline-flex;align-items:center;justify-content:center;position:relative;width:1.7rem;height:2.3rem}
+.mini-arch{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:5}
+.eyebrow .num b{font-weight:600;font-size:.8rem;padding-top:.45rem}
+.contact-card{position:relative;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0 100V34.0C0 13.5 30 6.0 50 0C70 6.0 100 13.5 100 34.0V100Z%22/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0 100V34.0C0 13.5 30 6.0 50 0C70 6.0 100 13.5 100 34.0V100Z%22/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;padding-top:11rem!important}
+.crown{position:absolute;left:50%;top:2.2rem;width:7.5rem;translate:-50% 0;color:var(--rubric)}
+.projects .card{-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0 100V20.0C0 7.2 30 3.2 50 0C70 3.2 100 7.2 100 20.0V100Z%22/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0 100V20.0C0 7.2 30 3.2 50 0C70 3.2 100 7.2 100 20.0V100Z%22/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;padding-top:4.5rem}
+.research-band .card:not(.projects .card){border-top:3px solid var(--rubric)}
+@media (max-width:900px){.iwan{right:-12vw;width:70vw;opacity:.45}.contact-card{padding-top:9rem!important}.crown{width:5.5rem;top:2.6rem}}
+@media (min-width:2200px){html{font-size:24px}}

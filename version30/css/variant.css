@@ -1,0 +1,31 @@
+/* Version 30 · Compass: the edvār circle becomes the home page's navigation, with Zeynep's portrait at its centre and the six sections as points on the ring; the rest is /new/ */
+.edvar .ring{fill:none;stroke:currentColor;stroke-width:.3}
+.edvar .ring.in{stroke-dasharray:.6 1.2}
+.edvar .chords line{stroke:currentColor;stroke-width:.14;opacity:.55}
+.edvar .pt{fill:currentColor}.edvar .tick{stroke:currentColor;stroke-width:.3}
+.hero{align-items:center}
+.hero-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4rem;align-items:center;padding:7rem 0 4rem}
+.hero h1{font-size:clamp(3rem,6.4vw,6.4rem)}
+.compass{position:relative;width:min(100% - 9rem,72svh);aspect-ratio:1;justify-self:center;color:rgba(245,238,226,.7)}
+.cring{position:absolute;inset:0;width:100%;height:100%;animation:turn 240s linear infinite}
+@keyframes turn{to{rotate:360deg}}
+@media (prefers-reduced-motion:reduce){.cring{animation:none}}
+.cport{position:absolute;left:50%;top:50%;width:50%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;object-fit:cover;object-position:55% 28%;box-shadow:0 0 0 .5rem rgba(245,238,226,.12),0 1.5rem 3rem rgba(0,0,0,.5)}
+.cp{position:absolute;translate:-50% -50%;display:flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--parchment);white-space:nowrap}
+.cp.l{flex-direction:row-reverse}
+.cp .dot{width:.9rem;height:.9rem;border-radius:50%;background:var(--parchment);box-shadow:0 0 0 .35rem rgba(245,238,226,.2);transition:transform .2s,background .2s;flex:none}
+.cp .lb{font:600 .74rem var(--ui);letter-spacing:.18em;text-transform:uppercase;background:rgba(25,20,16,.55);padding:.35rem .6rem;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.cp .lb b{font:600 .95rem var(--display);letter-spacing:.04em;color:#e8cdb5;margin-right:.25rem}
+.cp.r{translate:calc(-.45rem) -50%}.cp.l{translate:calc(-100% + .45rem) -50%}
+.cp:hover .dot,.cp:focus-visible .dot{background:#d9a48f;transform:scale(1.3)}
+.cp:hover{color:#fff}
+.hero::before{background:linear-gradient(180deg,rgba(25,20,16,.6),rgba(25,20,16,.45) 40%,rgba(25,20,16,.85))}
+@media (max-width:1100px){.cp .lb{font-size:.66rem;letter-spacing:.12em}}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;gap:2.5rem;padding:6rem 0 4rem}
+  .compass{order:-1;width:min(56vw,22rem)}
+  .cp .lb{font-size:.6rem;letter-spacing:.08em;padding:.25rem .45rem}
+  .cp .lb b{font-size:.8rem}
+  .cp .dot{width:.7rem;height:.7rem}
+}
+@media (min-width:2200px){html{font-size:24px}}

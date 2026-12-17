@@ -1,0 +1,37 @@
+/* Version 23 · Tilework: /new/ recoloured in the glazed-tile colours of Timurid buildings (cobalt, turquoise, gold), with an eight-point star frieze and edvār circles as section marks */
+:root{--rubric:#1f6f78;--cobalt:#1d3478;--turq:#2b9ea0;--gold:#c9a45c;--ink:#1a2340;--ink-soft:#44506a}
+a:hover{color:var(--turq)}
+.site-header::before{background:rgba(245,238,226,.9)}
+@media (max-width:900px){.site-nav{background:var(--cobalt)}}
+.hero{background:var(--cobalt)}
+.hero::before{background:linear-gradient(180deg,rgba(18,30,70,.6) 0%,rgba(18,30,70,.2) 32%,rgba(18,30,70,.45) 58%,rgba(14,24,58,.92) 100%)}
+.hero .eyebrow{color:#9fd8d6}
+.button.solid{background:var(--gold);border-color:var(--gold);color:var(--cobalt)}
+.button.solid:hover{color:var(--gold)}
+.hero-ring{position:absolute;right:6vw;top:50%;translate:0 -50%;width:min(44vw,70svh);color:rgba(201,164,92,.75);z-index:-1;pointer-events:none}
+.edvar .ring{fill:none;stroke:currentColor;stroke-width:.35}
+.edvar .ring.in{stroke-dasharray:.6 1.2}
+.edvar .chords line{stroke:currentColor;stroke-width:.18;opacity:.6}
+.edvar .mode{fill:rgba(43,158,160,.12);stroke:var(--turq);stroke-width:.45}
+.edvar .pt{fill:currentColor}.edvar .pt.on{fill:var(--turq)}
+.edvar .tick{stroke:currentColor;stroke-width:.3}
+.frieze{height:3rem;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2248%22 height=%2248%22 viewBox=%220 0 48 48%22%3E%3Crect width=%2248%22 height=%2248%22 fill=%22%231d3478%22/%3E%3Cg fill=%22none%22 stroke=%22%232b9ea0%22 stroke-width=%221.4%22%3E%3Cpolygon points=%2241.28,24.00 24.00,41.28 6.72,24.00 24.00,6.72%22/%3E%3Cpolygon points=%2236.22,36.22 11.78,36.22 11.78,11.78 36.22,11.78%22/%3E%3C/g%3E%3Ccircle cx=%2224.0%22 cy=%2224.0%22 r=%224.3%22 fill=%22%23c9a45c%22/%3E%3Cpath d=%22M0 0L6.7 6.7M48 0L41.3 6.7M0 48L6.7 41.3M48 48L41.3 41.3%22 stroke=%22%232b9ea0%22 stroke-width=%221.4%22/%3E%3C/svg%3E") 0 0/3rem 3rem repeat-x;border-top:3px solid var(--gold);border-bottom:3px solid var(--gold)}
+.mark{width:4.2rem;color:var(--cobalt);margin:0 0 1rem}
+.mark .ring{stroke-width:1.3}.mark .ring.in{stroke-width:.8}.mark .chords line{stroke-width:.55;opacity:.85}.mark .mode{stroke-width:1.2}.mark .pt{r:2}
+.research-head .mark,.pub-head .mark,.videos-section .mark{color:var(--gold)}
+.contact-card .mark{margin:0 auto 1rem}
+.band::before{background:rgba(20,32,74,.45)}
+.research-head .eyebrow,.pub-head .eyebrow{color:#a8e0dd}
+.pub-head::before{background:linear-gradient(90deg,rgba(20,32,74,.85),rgba(20,32,74,.3))}
+.dates{border-left-color:var(--turq)}.dates li::before{background:var(--turq)}
+.book .status{border-color:var(--turq);color:var(--rubric)}
+.portrait-frame::before{border:2px solid var(--turq);background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2240%22 height=%2240%22 viewBox=%220 0 40 40%22%3E%3Cg fill=%22none%22 stroke=%22rgba(43,158,160,.35)%22 stroke-width=%221%22%3E%3Cpolygon points=%2234.40,20.00 20.00,34.40 5.60,20.00 20.00,5.60%22/%3E%3Cpolygon points=%2230.18,30.18 9.82,30.18 9.82,9.82 30.18,9.82%22/%3E%3C/g%3E%3Ccircle cx=%2220.0%22 cy=%2220.0%22 r=%223.6%22 fill=%22%23c9a45c%22/%3E%3Cpath d=%22M0 0L5.6 5.6M40 0L34.4 5.6M0 40L5.6 34.4M40 40L34.4 34.4%22 stroke=%22rgba(43,158,160,.35)%22 stroke-width=%221%22/%3E%3C/svg%3E") 0 0/2.5rem 2.5rem}
+.videos-section{background:var(--cobalt) url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2272%22 height=%2272%22 viewBox=%220 0 72 72%22%3E%3Cg fill=%22none%22 stroke=%22%232b4795%22 stroke-width=%221.1%22%3E%3Cpolygon points=%2261.92,36.00 36.00,61.92 10.08,36.00 36.00,10.08%22/%3E%3Cpolygon points=%2254.33,54.33 17.67,54.33 17.67,17.67 54.33,17.67%22/%3E%3C/g%3E%3Ccircle cx=%2236.0%22 cy=%2236.0%22 r=%226.5%22 fill=%22%232a4ea0%22/%3E%3Cpath d=%22M0 0L10.1 10.1M72 0L61.9 10.1M0 72L10.1 61.9M72 72L61.9 61.9%22 stroke=%22%232b4795%22 stroke-width=%221.1%22/%3E%3C/svg%3E") 0 0/4rem 4rem}
+.videos-section .eyebrow{color:#a8e0dd}
+.video .play{background:rgba(29,52,120,.6);border-color:var(--gold)}
+.button.dark:hover{background:var(--cobalt)}
+.email{border-bottom-color:var(--turq)}
+.site-footer{background:#141c38;border-top:3px solid var(--gold)}
+.scrolled .nav-list a.active{color:var(--turq)}
+@media (max-width:900px){.hero-ring{right:-30vw;top:32%;width:100vw;opacity:.45}.frieze{height:2.25rem;background-size:2.25rem 2.25rem}}
+@media (min-width:2200px){html{font-size:24px}}

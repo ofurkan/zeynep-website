@@ -1,0 +1,26 @@
+/* Version 21 · New + Edvār: the /new/ design with the circle diagrams of the edvār treatises drawn in as a second layer */
+.edvar{display:block}
+.edvar .ring{fill:none;stroke:currentColor;stroke-width:.35}
+.edvar .ring.in{stroke-dasharray:.6 1.2;opacity:.7}
+.edvar .chords line{stroke:currentColor;stroke-width:.18;opacity:.55}
+.edvar .mode{fill:rgba(138,47,28,.08);stroke:var(--rubric);stroke-width:.3}
+.edvar .pt{fill:currentColor}
+.edvar .pt.on{fill:#d9a48f}
+.edvar .tick{stroke:currentColor;stroke-width:.3}
+.mini{width:1.35em;height:1.35em;flex:none}
+.mini .ring{fill:none;stroke:currentColor;stroke-width:3}
+.mini .chords line{stroke:currentColor;stroke-width:1.6;opacity:.8}
+.monogram{display:inline-flex;align-items:center;gap:.6rem}
+.eyebrow .num{display:inline-flex;align-items:center;gap:.45rem}
+.eyebrow .num .mini{width:1.1rem;height:1.1rem}
+.hero-edvar{position:absolute;right:max(-8vw,-9rem);top:50%;width:min(64vw,86svh);aspect-ratio:1;translate:0 -50%;color:rgba(245,238,226,.5);z-index:-1;animation:turn 300s linear infinite;pointer-events:none}
+.hero-edvar .mode{fill:rgba(217,164,143,.1);stroke:#e9b9a3}
+@keyframes turn{to{rotate:360deg}}
+@media (prefers-reduced-motion:reduce){.hero-edvar{animation:none}}
+.divider{position:relative;height:0;border-top:1px solid var(--line);color:var(--rubric)}
+.divider .edvar{position:absolute;left:50%;top:0;width:5.5rem;translate:-50% -50%;background:var(--parchment);border-radius:50%;padding:.4rem}
+#performance{border-top:0!important}
+.contact-card{position:relative;overflow:hidden;isolation:isolate}
+.card-edvar{position:absolute;left:50%;top:50%;width:150%;translate:-50% -50%;color:var(--rubric);opacity:.13;z-index:-1}
+@media (max-width:900px){.hero-edvar{right:-40vw;top:30%;width:115vw;opacity:.4}}
+@media (min-width:2200px){html{font-size:24px}}

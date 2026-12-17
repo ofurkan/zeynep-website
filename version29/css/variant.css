@@ -1,0 +1,57 @@
+/* Version 29 · Herat night: /new/ at night, in lapis blue and gold; the edvār circle becomes a star chart over the manuscript, and the portrait sits in a Timurid arch */
+:root{--parchment:#0f1630;--parchment-2:#151e3e;--ink:#eee4cf;--ink-soft:#b9b4a6;--rubric:#d6b06a;--gold:#d6b06a;--turq:#5ec4bf;--line:rgba(214,176,106,.22)}
+body{background:var(--parchment);color:var(--ink)}
+a:hover{color:var(--gold)}
+.site-header::before{background:rgba(12,18,40,.88)}
+.site-header.scrolled{color:var(--ink)}
+.scrolled .nav-list a.active{color:var(--gold)}
+@media (max-width:900px){.site-nav{background:#0b1128;color:var(--ink)}.menu-open{color:var(--ink)!important}}
+.hero{background:#0b1128;color:var(--ink)}
+.site-header{color:var(--ink)}
+.hero-lede{color:rgba(238,228,207,.9)}
+.research-head,.pub-head,.band-credit,.videos-section,.video{color:var(--ink)}
+.hero-credit{color:rgba(238,228,207,.6)}
+.button.ghost{color:var(--ink)}
+.hero-bg{filter:grayscale(1) brightness(.55) sepia(.2) hue-rotate(185deg) saturate(2.2)}
+.hero::before{background:linear-gradient(180deg,rgba(11,17,40,.55),rgba(11,17,40,.2) 35%,rgba(11,17,40,.55) 60%,rgba(11,17,40,.95))}
+.hero .eyebrow{color:var(--turq)}
+.hero h1 em{color:var(--gold)}
+.sky{position:absolute;right:5vw;top:50%;translate:0 -50%;width:min(46vw,76svh);z-index:-1;pointer-events:none}
+.edvar .ring{fill:none;stroke:rgba(214,176,106,.55);stroke-width:.25}
+.edvar .ring.in{stroke-dasharray:.4 1.4}
+.edvar .chords line{stroke:rgba(238,228,207,.35);stroke-width:.12}
+.edvar .mode{fill:rgba(94,196,191,.06);stroke:var(--turq);stroke-width:.3}
+.edvar .tick{stroke:rgba(214,176,106,.6);stroke-width:.25}
+.edvar .pt{fill:#fff6dc;filter:drop-shadow(0 0 1.2px #ffe7a6) drop-shadow(0 0 2.5px rgba(255,220,150,.8));animation:tw 4s ease-in-out infinite}
+.edvar .pt:nth-of-type(3n){animation-delay:-1.3s}.edvar .pt:nth-of-type(3n+1){animation-delay:-2.6s}
+@keyframes tw{50%{opacity:.45}}
+@media (prefers-reduced-motion:reduce){.edvar .pt{animation:none}}
+.button.solid{background:var(--gold);border-color:var(--gold);color:#0f1630}
+.button.solid:hover{color:var(--gold);background:transparent}
+.button.ghost:hover{background:var(--ink);color:#0f1630}
+.button.dark{color:var(--ink)}
+.button.dark:hover{background:var(--gold);border-color:var(--gold);color:#0f1630}
+.portrait-frame::before{display:none}
+.portrait-frame img{-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 125%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0 125V46.5C0 19.1 30 8.5 50 0C70 8.5 100 19.1 100 46.5V125Z%22/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 125%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0 125V46.5C0 19.1 30 8.5 50 0C70 8.5 100 19.1 100 46.5V125Z%22/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+.portrait-frame{filter:drop-shadow(0 0 0 transparent)}
+.portrait-frame::after{content:"";position:absolute;inset:-.75rem;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 125%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0 125V46.5C0 19.1 30 8.5 50 0C70 8.5 100 19.1 100 46.5V125Z%22/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 125%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0 125V46.5C0 19.1 30 8.5 50 0C70 8.5 100 19.1 100 46.5V125Z%22/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;background:linear-gradient(var(--gold),#8a6a30);z-index:-1}
+.band::before{background:rgba(11,17,40,.62)}
+.band .card{background:rgba(21,30,62,.82)}
+.band .questions{background:rgba(15,22,48,.7)}
+.card{background:var(--parchment-2);box-shadow:0 1.5rem 3rem rgba(0,0,0,.4)}
+.research-head .eyebrow,.pub-head .eyebrow{color:var(--turq)}
+.pub-head::before{background:linear-gradient(90deg,rgba(11,17,40,.88),rgba(11,17,40,.35))}
+.spotlight{background:#000}
+figcaption,.caption{color:var(--ink-soft)}
+.videos-section{background:#0b1128}
+.videos-section .eyebrow{color:var(--turq)}
+.site-footer{background:#080d20}
+.featured-book img{box-shadow:0 1rem 2.5rem rgba(0,0,0,.6)}
+.contact-card{position:relative;overflow:hidden;isolation:isolate}
+.chart.small{position:absolute;left:50%;top:50%;width:130%;translate:-50% -50%;z-index:-1;opacity:.5}
+.contact-card p{color:var(--ink-soft)}
+.email{border-bottom-color:var(--gold)}
+.dates li::before{background:var(--gold)}
+.book .status{border-color:var(--gold);color:var(--gold)}
+@media (max-width:900px){.sky{right:-30vw;top:30%;width:100vw;opacity:.6}}
+@media (min-width:2200px){html{font-size:24px}}

@@ -1,0 +1,34 @@
+/* Version 27 · Usul: /new/ with the rhythmic-cycle circles of Ottoman music theory (strong and weak strokes around a ring) as section marks, and a cycle dial that fills as you read */
+.usul .ring{fill:none;stroke:currentColor;stroke-width:1.6}
+.usul .d{fill:currentColor}
+.usul .t{fill:var(--parchment);stroke:currentColor;stroke-width:1.6}
+.usul .r{fill:currentColor;opacity:.6}
+.edvar .ring{fill:none;stroke:currentColor;stroke-width:.35}
+.edvar .chords line{stroke:currentColor;stroke-width:.18;opacity:.6}
+.edvar .mode{fill:none;stroke:#e9b9a3;stroke-width:.45}
+.edvar .pt{fill:currentColor}
+.cycles{position:absolute;right:6vw;top:50%;translate:0 -50%;width:min(42vw,70svh);aspect-ratio:1;z-index:-1;color:rgba(245,238,226,.7);pointer-events:none}
+.cycles svg{position:absolute;inset:0;width:100%;height:100%}
+.u-out{animation:turn 32s linear infinite}
+.u-out .ring{stroke-width:.5}.u-out .t{fill:rgba(31,26,22,.4);stroke-width:.5}
+@keyframes turn{to{rotate:360deg}}
+@media (prefers-reduced-motion:reduce){.u-out{animation:none}}
+.eyebrow .num{display:inline-flex;align-items:center;gap:.5rem}
+.mk{width:2.6rem;height:2.6rem}.mk .ring{stroke-width:3.5}.mk .d{r:8}.mk .t{r:7;stroke-width:3.5}.mk .r{r:3}
+.dates{border-left:0}
+.dates li{padding-left:1.6rem}
+.dates li::before{width:.7rem;height:.7rem;border-radius:50%;transform:none;left:0;top:.45em;background:var(--parchment);border:1.5px solid var(--rubric)}
+.dates li:first-child::before{background:var(--rubric)}
+.questions li::before{content:"";width:.75rem;height:.75rem;border-radius:50%;border:1.5px solid var(--rubric);top:.45em}
+.questions li:nth-child(odd)::before{background:var(--rubric)}
+.udial{position:fixed;right:1.25rem;bottom:1.25rem;width:4.6rem;height:4.6rem;z-index:40;border-radius:50%;background:rgba(245,238,226,.85);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 .5rem 1.5rem -.5rem rgba(31,26,22,.4);opacity:0;transition:opacity .4s}
+.udial.show{opacity:1}
+.udial svg{width:100%;height:100%;rotate:0deg}
+.udial .track{fill:none;stroke:var(--line);stroke-width:3}
+.udial .prog{fill:none;stroke:var(--rubric);stroke-width:3;stroke-dasharray:var(--p,0) 100;transform:rotate(-90deg);transform-origin:50% 50%}
+.udial .beat circle{fill:var(--parchment);stroke:var(--ink);stroke-width:2.2;transition:fill .3s}
+.udial .beat.on circle{fill:var(--rubric);stroke:var(--rubric)}
+.udial .beat.cur circle{fill:var(--ink);stroke:var(--ink)}
+.ulab{position:absolute;inset:0;display:grid;place-items:center;font:600 1rem var(--display);color:var(--ink)}
+@media (max-width:900px){.cycles{right:-25vw;top:30%;width:95vw;opacity:.45}.udial{width:3.8rem;height:3.8rem;right:.9rem;bottom:.9rem}.ulab{font-size:.85rem}}
+@media (min-width:2200px){html{font-size:24px}}

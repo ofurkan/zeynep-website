@@ -1,0 +1,26 @@
+/* Version 26 · Duotone Edvār: version 15's duotone photographs, here in iron-gall ink and parchment, on the /new/ design; colour is kept only for Zeynep in the Venice photo, and edvār circles are drawn over the pictures in rubric red */
+.edvar .ring{fill:none;stroke:currentColor;stroke-width:.3}
+.edvar .ring.in{stroke-dasharray:.6 1.2}
+.edvar .chords line{stroke:currentColor;stroke-width:.15;opacity:.7}
+.edvar .mode{fill:none;stroke:#e07a5c;stroke-width:.45}
+.edvar .pt{fill:currentColor}.edvar .tick{stroke:currentColor;stroke-width:.3}
+.hero-bg{transform:scale(1.12)}
+.hero::before{background:linear-gradient(180deg,rgba(31,26,22,.35),rgba(31,26,22,.1) 35%,rgba(31,26,22,.4) 60%,rgba(31,26,22,.9))}
+.ovl{position:absolute;right:5vw;top:50%;translate:0 -50%;width:min(46vw,74svh);color:rgba(224,122,92,.85);z-index:-1;pointer-events:none;mix-blend-mode:screen}
+.band::before{background:rgba(31,26,22,.5)}
+.research-band{background-image:url("../img/research-bg-duo.jpg")}
+.contact-band{background-image:url("../img/contact-bg-duo.jpg")}
+.pub-head{background-image:url("../img/marbled-bg-duo.jpg")}
+.portrait-frame::before{display:none}
+.pf-ring{position:absolute;width:135%;left:-17.5%;top:50%;translate:0 -50%;color:var(--rubric);z-index:-1;opacity:.55}
+.spot-base{filter:blur(.8px)!important}
+.spotlight{position:relative}
+.sp-ring .ring{stroke-width:.7}.sp-ring .chords{display:none}.sp-ring .tick{stroke-width:.8}
+.sp-ring{position:absolute;width:50%;left:60.5%;top:52%;translate:-50% -50%;color:#e07a5c;z-index:2;opacity:.9;pointer-events:none}
+.video{filter:grayscale(1) sepia(.55) contrast(1.05)}
+.video:hover{filter:none}
+.featured-book img{filter:sepia(.35)}
+@media (max-width:900px){.ovl{right:-30vw;top:30%;width:100vw;opacity:.5}}
+
+#about{overflow-x:clip}
+@media (min-width:2200px){html{font-size:24px}}
