@@ -607,3 +607,12 @@ figcaption, .caption {
   .hero-lede { font-size: 1.05rem; }
   .questions { padding: 1.5rem; }
 }
+
+/* Cards over the photo bands (Research, Contact) are slightly see-through,
+   so the manuscript behind them shows faintly */
+.band .card {
+  background: rgba(245, 238, 226, 0.8);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+}
+.band .questions { background: rgba(236, 226, 209, 0.6); }
